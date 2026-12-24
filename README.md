@@ -1,4 +1,4 @@
-<h1 align="center">👋 Xin chào, tôi là Tiêu Hoàng Phúc</h1>
+<h1 align="center">👋 Xin chào, tôi là Hoangphuc187</h1>
 
 <p align="center">
   <em>"Learn, Build, Improve — từng bước trở thành một Back-End Developer tốt hơn."</em>
@@ -19,10 +19,6 @@
 
 ## 👨‍💻 Giới thiệu
 
-* 👤 **Tên:** Tiêu Hoàng Phúc
-* 🎓 **Sinh viên năm cuối:** Công nghệ Thông tin
-* 🌍 **Đến từ:** Cà Mau, Vietnam
-* 📍 **Hiện tại:** Ho Chi Minh City, Vietnam
 * 💼 **Định hướng:** Back-End Developer • Fresher / Junior
 * 💡 **Tập trung:** Backend Development • RESTful API • Database • Authentication
 * 🧠 **Đang phát triển:** Node.js • Express.js • ASP.NET Core • MongoDB • SQL Server
@@ -65,6 +61,7 @@ Tôi muốn xây dựng nền tảng Back-End thật vững trước khi mở r�
 **🔧 Tools:** Git • GitHub • Postman • Docker • Jira
 
 **☁️ Cloud & AI:** AWS S3 • Google Gemini API • AssemblyAI
+
 ---
 
 ## 📌 Core Tech
@@ -121,28 +118,6 @@ Tôi sẵn sàng học hỏi từ team, tiếp nhận feedback và cải thiện
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Hoangphuc187&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
-## 📬 Liên hệ
-
-<p align="center">
-  <a href="mailto:tieuhoangphuckk@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Hoangphuc187-red?style=for-the-badge&logo=gmail">
-  </a>
-
-  <a href="https://www.facebook.com/Phucnepla">
-    <img src="https://img.shields.io/badge/Facebook-Phucnepla-blue?style=for-the-badge&logo=facebook">
-  </a>
-
-  <a href="https://github.com/Hoangphuc187">
-    <img src="https://img.shields.io/badge/GitHub-Hoangphuc187-black?style=for-the-badge&logo=github">
-  </a>
-
-  <a href="https://zalo.me/0398249541">
-    <img src="https://img.shields.io/badge/Zalo-0398249541-lightblue?style=for-the-badge&logo=messenger">
-  </a>
 </p>
 
 ---
