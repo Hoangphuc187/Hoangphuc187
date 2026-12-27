@@ -72,47 +72,10 @@ Tôi muốn xây dựng nền tảng Back-End thật vững trước khi mở r�
 
 ---
 
-## 📖 Currently Learning
-
-* 🔥 Advanced Node.js & Express.js
-* 🏗️ Backend Architecture
-* 🔐 Authentication & Authorization
-* 🗄️ Database Optimization
-* ⚡ API Performance
-* 🐳 Docker
-* ☁️ AWS
-* 📐 System Design
-* 🧹 Clean Code
-
----
-
-## 💭 My Mindset
-
-> **Understand → Build → Test → Improve**
-
-Tôi không muốn chỉ học cách sử dụng một công nghệ.
-
-Tôi muốn hiểu **tại sao nó hoạt động**, cách các thành phần trong hệ thống kết nối với nhau và cách cải thiện hệ thống khi phát sinh vấn đề.
-
----
-
-## 🤝 Open to Opportunities
-
-Hiện tại tôi đang tìm kiếm cơ hội:
-
-* 💼 **Fresher Back-End Developer**
-* 👨‍💻 **Junior Back-End Developer**
-* 🚀 Internship / Entry-level Backend
-* 🤝 Các cơ hội học hỏi và làm việc trong môi trường phát triển phần mềm thực tế
-
-Tôi sẵn sàng học hỏi từ team, tiếp nhận feedback và cải thiện kỹ năng qua từng công việc thực tế.
-
----
-
 ## 📊 Thống kê GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hoangphuc187&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats-red-phi.vercel.app/api?username=Hoangphuc187&show_icons=true&theme=tokyonight" height="165"/>
   <img src="https://github-readme-stats-red-phi.vercel.app/api/top-langs/?username=Hoangphuc187&layout=compact&theme=tokyonight" height="165"/>
 </p>
 
